@@ -48,4 +48,4 @@ Client delivery and embedded projects.
 - **Łącznie projektów**: 26
 - **Strony projektów**: `https://zlecenia.github.io/<repo>/`
 
-_Ostatnia aktualizacja: 2026-12-17_
+_Ostatnia aktualizacja: 2026-12-18_
